@@ -1,4 +1,5 @@
 def add_time(start, duration, day=None):
+    
     # Split start time
     time, period = start.split()
     start_hour, start_minute = map(int, time.split(":"))

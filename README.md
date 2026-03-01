@@ -32,32 +32,49 @@ The project is built according to the FreeCodeCamp Scientific Computing with Pyt
 
 ## ▶️ Example Usage
 print(add_time('3:30 PM', '2:12'))
+
 print(add_time('11:55 AM', '3:12'))
+
 print(add_time('10:10 PM', '3:30'))
+
 print(add_time('11:43 PM', '24:20', 'tueSday'))
+
 print(add_time('6:30 PM', '205:12'))
+
 print(add_time('3:00 PM', '3:10'))
+
 print(add_time('11:30 AM', '2:32', 'Monday'))
+
 print(add_time('10:10 PM', '3:30'))
+
 print(add_time('11:43 PM', '24:20', 'tueSday'))
 
 ---
 
 ## ✅ Example Output
+
 5:42 PM
+
 3:07 PM
+
 1:40 AM (next day)
+
 12:03 AM, Thursday (2 days later)
+
 7:42 AM (9 days later)
+
 6:10 PM
+
 2:02 PM, Monday
+
 1:40 AM (next day)
+
 12:03 AM, Thursday (2 days later)
 
 ---
 
 ## 🗂️ Project Structure
-time_calculator/
+time_calculator
 
 
 ├── time_calculator.py   # Contains add_time function
@@ -96,3 +113,13 @@ time_calculator/
 - Working with strings and formats
 - Handling edge cases in logic
 - Writing clean, reusable Python functions
+
+---
+
+## 👨‍💻 Author
+
+**Ranjan Singh**
+
+📧Email: singhranjano602@gmail.com
+
+🔗[linkedIn](https://www.linkedin.com/in/ranjan-singh-699735354/)
